@@ -1,0 +1,6 @@
+{
+  "name": "Rummy Score Tracker",
+  "description": "A sleek, mobile-first Rummy score tracker with card-based entry, automatic eliminations, undoable round history, celebrations, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
